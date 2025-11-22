@@ -12,4 +12,13 @@ images:
   newName: nginx
   newTag: 1.21.6
 
+configMapGenerator:
+- name: app-config
+  literals:
+  - ENVIRONMENT=production
+  - LOG_LEVEL=info
+  - crt=some valuea
+
+
+
 namespace: production

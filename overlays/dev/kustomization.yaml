@@ -3,3 +3,15 @@ resources:
 
 # Aggiunge un prefisso a tutte le risorse in dev
 namePrefix: dev-
+
+
+# Generatore di ConfigMap
+configMapGenerator:
+- name: app-config
+  literals:
+  - ENVIRONMENT=development
+  - LOG_LEVEL=debug
+  - crt=some value development
+
+
+namespace: development
