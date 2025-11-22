@@ -9,3 +9,11 @@ configMapGenerator:
   - ENVIRONMENT=production
   - LOG_LEVEL=info
   - crt=some valuea
+
+
+commonLabels:
+  owner: team-devops
+  project: my-kustomize-app
+
+commonAnnotations:
+  sre-alert: "true"
