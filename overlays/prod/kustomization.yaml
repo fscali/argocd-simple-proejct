@@ -6,3 +6,10 @@ namePrefix: prod-
 replicas:
 - name: my-app
   count: 2
+
+images:
+- name: nginx
+  newName: nginx
+  newTag: 1.21.6
+
+namespace: production
