@@ -18,3 +18,5 @@ spec:
         envFrom:
         - configMapRef:
             name: app-config
+        ports:
+        - containerPort: 80

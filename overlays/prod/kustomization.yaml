@@ -22,3 +22,24 @@ configMapGenerator:
 
 
 namespace: production
+
+patches:
+- path: resources-patch.yaml
+  target:
+    kind: Deployment
+    name: my-app
+- target:
+    kind: Deployment
+    name: my-app
+  patch: |-
+    - op: replace
+      path: /spec/template/spec/containers/0/ports/0/containerPort
+      value: 8080
+- target:
+    kind: Service
+    name: my-service
+  patch: |-
+    - op: replace
+      path: /spec/ports/0/targetPort
+      value: 8080
+
