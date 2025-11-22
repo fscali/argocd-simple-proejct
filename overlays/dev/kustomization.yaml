@@ -1,0 +1,5 @@
+resources:
+- ../../base # Punta alla cartella base
+
+# Aggiunge un prefisso a tutte le risorse in dev
+namePrefix: dev-

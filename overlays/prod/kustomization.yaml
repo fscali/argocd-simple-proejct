@@ -1,0 +1,8 @@
+resources:
+- ../../base
+
+namePrefix: prod-
+# Cambia il numero di repliche senza toccare il deployment originale
+replicas:
+- name: my-app
+  count: 2
