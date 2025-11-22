@@ -43,3 +43,5 @@ patches:
       path: /spec/ports/0/targetPort
       value: 8080
 
+components:
+- ../../components/mysql-client
